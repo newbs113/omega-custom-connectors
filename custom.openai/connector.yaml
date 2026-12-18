@@ -1,0 +1,6 @@
+id: "custom.openai"
+title: "OpenAI"
+description: "Call OpenAI GPT models through Joe's OpenAI API account."
+include_in_prompt: true
+require_auth: true
+aliases: ["ChatGPT", "GPT"]

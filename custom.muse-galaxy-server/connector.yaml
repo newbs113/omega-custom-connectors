@@ -1,0 +1,6 @@
+id: "custom.muse-galaxy-server"
+title: "Muse Galaxy Server"
+description: "Read and send Muse Talk room messages as Omega through Joe's Muse Galaxy sync server."
+include_in_prompt: true
+require_auth: true
+aliases: ["Muse Talk", "Muse Galaxy sync server", "satankun"]
